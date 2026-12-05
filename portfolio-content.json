@@ -1,0 +1,272 @@
+{
+  "projects": [
+    {
+      "id": "rigsmith",
+      "name": "RigSmith",
+      "eyebrow": "PC planning · Interactive prototype",
+      "summary": "Less guesswork. A more considered PC build.",
+      "description": "A PC-building workspace that brings component selection, compatibility checks, estimated power needs, and cost summaries into one clear interface.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "Convex Auth"
+      ],
+      "features": [
+        "Visual selection across eight PC component categories",
+        "Rule-based compatibility checks and wattage estimates",
+        "Cost summaries from a local component catalog",
+        "Copyable build specification and parts list"
+      ],
+      "status": "Interactive prototype",
+      "publicRepo": false,
+      "demoUrl": null,
+      "caseStudy": [
+        {
+          "title": "The problem",
+          "text": "Choosing PC parts means reasoning about socket types, memory generations, physical dimensions, power, and budget at the same time."
+        },
+        {
+          "title": "What I built",
+          "text": "An interactive planning prototype organized around component categories, a shared build state, and rule-based validation. Compatibility feedback makes conflicts visible as the system takes shape."
+        },
+        {
+          "title": "The result",
+          "text": "A working interface for exploring part choices, reviewing estimated power and cost, and copying a complete build summary. The current prototype uses local catalog data."
+        }
+      ],
+      "repoUrl": null
+    },
+    {
+      "id": "promptguard",
+      "name": "PromptGuard Pro",
+      "eyebrow": "Privacy tooling · Browser utility",
+      "summary": "Keep useful context. Share less sensitive data.",
+      "description": "A browser-first utility that replaces selected sensitive prompt content with placeholders, then restores the original context in a pasted AI response.",
+      "stack": [
+        "React",
+        "JavaScript",
+        "Vite",
+        "Tailwind CSS",
+        "Wink-NLP"
+      ],
+      "features": [
+        "Pattern matching for email, phone, and selected API-key formats",
+        "Optional local entity detection for names and organizations",
+        "Custom redaction rules stored in the browser",
+        "Copy a sanitized prompt and restore response placeholders"
+      ],
+      "status": "Live browser utility",
+      "publicRepo": true,
+      "demoUrl": "https://aadishn.github.io/prompt-guard-pro/",
+      "caseStudy": [
+        {
+          "title": "The problem",
+          "text": "Useful AI prompts often contain details that do not need to be shared. Removing those details manually can break the context that makes the prompt useful."
+        },
+        {
+          "title": "What I built",
+          "text": "A deliberate sanitization step combining pattern matching, optional local entity detection, and custom rules. A session map keeps track of the replacements so the original details can be restored in a response."
+        },
+        {
+          "title": "The result",
+          "text": "A live client-side utility for a manual copy-and-paste AI workflow. It gives people a way to review and reduce selected sensitive content before sharing a prompt."
+        }
+      ],
+      "repoUrl": "https://github.com/aadishn/prompt-guard-pro"
+    },
+    {
+      "id": "draftfc",
+      "name": "Draft FC",
+      "eyebrow": "Football · Simulation experiment",
+      "summary": "Draft your XI. Play out the possibilities.",
+      "description": "An interactive football sandbox for drafting squads, testing formations, and watching a 38-gameweek season unfold through simulated matches and league tables.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Motion",
+        "Express"
+      ],
+      "features": [
+        "Season-specific draft pools and configurable formations",
+        "Animated drafting with squad rating and chemistry",
+        "Rating-driven match simulation and evolving standings",
+        "A complete 38-gameweek campaign and season review"
+      ],
+      "status": "Simulation prototype",
+      "publicRepo": false,
+      "demoUrl": null,
+      "caseStudy": [
+        {
+          "title": "The problem",
+          "text": "A fantasy squad is easy to imagine. Making the consequences of those choices feel coherent and playable takes connected data, rules, and interaction design."
+        },
+        {
+          "title": "What I built",
+          "text": "A football simulation experience connecting season-specific player pools and formation slots to chemistry scoring, a rating-driven match engine, league standings, and a season review."
+        },
+        {
+          "title": "The result",
+          "text": "A playable prototype that takes a custom XI from the draft room through a full simulated campaign. Ratings, match outcomes, and commentary are part of an entertainment simulation."
+        }
+      ],
+      "repoUrl": null
+    },
+    {
+      "id": "tnhub",
+      "name": "TN Central Hub",
+      "eyebrow": "Independent project",
+      "summary": "A project connected to TN Central Hub.",
+      "description": "Project details will be added once the exact repository or application link is confirmed.",
+      "stack": [],
+      "features": [],
+      "status": "Details to follow",
+      "publicRepo": false,
+      "demoUrl": null,
+      "caseStudy": [
+        {
+          "title": "A closer look, coming soon",
+          "text": "This project has a reserved place in my portfolio. More details will be added here."
+        }
+      ],
+      "repoUrl": null
+    },
+    {
+      "id": "evema",
+      "name": "EveMa",
+      "eyebrow": "Event management · Communication platform",
+      "summary": "Connecting event visitors, exhibitors, and follow-ups.",
+      "description": "An event management platform that uses data acquisition, transmission, and analytics as a communication medium between visitors and exhibitors, supporting relevant connections and follow-ups.",
+      "stack": [],
+      "features": [
+        "Data acquisition and transmission between visitors and exhibitors",
+        "Visitor-profile analysis to identify stalls aligned with interests",
+        "Support for identifying potential business leads and continuing follow-ups"
+      ],
+      "status": "Completed project",
+      "publicRepo": false,
+      "demoUrl": null,
+      "period": "Aug 2020 – Oct 2020",
+      "caseStudy": [
+        {
+          "title": "Purpose",
+          "text": "Create a communication medium between event visitors and exhibitors, using data acquisition, transmission, and analytics to support follow-ups."
+        },
+        {
+          "title": "Project scope",
+          "text": "Visitor-profile analysis helps identify stalls suited to a visitor’s interests and surface potential business leads."
+        },
+        {
+          "title": "Project period",
+          "text": "August–October 2020."
+        }
+      ],
+      "repoUrl": null
+    },
+    {
+      "id": "spotify",
+      "name": "Exploratory Data Analysis on Spotify Data",
+      "eyebrow": "Data analysis · Course project",
+      "summary": "Exploring a Kaggle Spotify dataset with pandas and seaborn.",
+      "description": "An exploratory data analysis project using a Kaggle Spotify dataset, undertaken for Data Analysis: Zero to Pandas by Jovian.Ai in collaboration with freeCodeCamp.org.",
+      "stack": [
+        "pandas",
+        "seaborn"
+      ],
+      "features": [
+        "Exploration of a Spotify dataset from Kaggle",
+        "Tabular data analysis using pandas",
+        "Visual exploration using seaborn"
+      ],
+      "status": "Completed course project",
+      "publicRepo": false,
+      "demoUrl": null,
+      "period": "Oct 2020",
+      "caseStudy": [
+        {
+          "title": "The dataset",
+          "text": "Exploratory analysis of a Spotify dataset made available through Kaggle."
+        },
+        {
+          "title": "The work",
+          "text": "Used pandas for tabular data analysis and seaborn for visual exploration."
+        },
+        {
+          "title": "Learning context",
+          "text": "Undertaken in October 2020 for Data Analysis: Zero to Pandas by Jovian.Ai in collaboration with freeCodeCamp.org."
+        }
+      ],
+      "repoUrl": null
+    }
+  ],
+  "certifications": [
+    {
+      "id": "ea-product-management",
+      "title": "Product Management Job Simulation",
+      "issuer": "Forage",
+      "organization": "Electronic Arts",
+      "displayIssuer": "Electronic Arts · Forage",
+      "type": "Job simulation completion",
+      "certificateType": "Certificate of Completion",
+      "recipient": "Aadish N",
+      "date": "2024-08-22",
+      "summary": "Practical exercises in understanding key performance indicators and planning a data-driven presentation.",
+      "topics": [
+        "Key performance indicators",
+        "Data-driven presentation"
+      ],
+      "credentialURL": "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/Electronic%20Arts/5genWYpfo5b57G7yv_Electronic%20Arts_CiuqqRFj78Mpt5HCe_1724310390106_completion_certificate.pdf",
+      "preview": "./assets/certificates/ea-product-management-preview.png",
+      "original": "./assets/certificates/ea-product-management-original.pdf"
+    },
+    {
+      "id": "jpmorgan-agile",
+      "title": "Agile Job Simulation",
+      "issuer": "Forage",
+      "organization": "JPMorgan Chase & Co.",
+      "displayIssuer": "JPMorgan Chase & Co. · Forage",
+      "type": "Job simulation completion",
+      "certificateType": "Certificate of Completion",
+      "recipient": "Aadish N",
+      "date": "2024-08-12",
+      "summary": "Practical exercises covering Agile, Scrum, user stories, sprint reviews, retrospectives, backlog refinement and daily standups.",
+      "topics": [
+        "Intro to Agile",
+        "Scrum at JPMC",
+        "User stories",
+        "Sprint reviews and retrospectives",
+        "Backlog refinement",
+        "Daily standups"
+      ],
+      "credentialURL": "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/J.P.%20Morgan/5QiaMtZ4k8ngYKn4D_JPMorgan%20Chase%20&%20Co._CiuqqRFj78Mpt5HCe_1723453437173_completion_certificate.pdf",
+      "preview": "./assets/certificates/jpmorgan-agile-preview.png",
+      "original": "./assets/certificates/jpmorgan-agile-original.pdf"
+    },
+    {
+      "id": "jovian-data-analysis",
+      "title": "Data Analysis with Python: Zero to Pandas",
+      "issuer": "Jovian",
+      "organization": "Jovian",
+      "displayIssuer": "Jovian",
+      "type": "Course completion",
+      "certificateType": "Certificate of Accomplishment",
+      "recipient": "Aadish N",
+      "date": "2020-10-23",
+      "summary": "An online course in Python, NumPy, Pandas, visualization and exploratory data analysis, representing approximately 60 hours of coursework.",
+      "topics": [
+        "Python",
+        "NumPy",
+        "Pandas",
+        "Data visualization",
+        "Exploratory data analysis"
+      ],
+      "credentialURL": "https://jovian.com/certificate/MFQTEMJZGA",
+      "preview": "./assets/certificates/jovian-data-analysis-preview.png",
+      "original": "./assets/certificates/jovian-data-analysis-original.jpg"
+    }
+  ]
+}
