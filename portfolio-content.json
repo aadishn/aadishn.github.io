@@ -118,19 +118,19 @@
     },
     {
       "id": "tnhub",
-      "name": "TN Central Hub",
-      "eyebrow": "Independent project",
-      "summary": "A project connected to TN Central Hub.",
-      "description": "Project details will be added once the exact repository or application link is confirmed.",
+      "name": "TN Citizen Hub",
+      "eyebrow": "Citizen services · Independent guide",
+      "summary": "An independent guide to Tamil Nadu services and schemes.",
+      "description": "An independent citizen guide for discovering Tamil Nadu government services, schemes, and benefits.",
       "stack": [],
       "features": [],
-      "status": "Details to follow",
+      "status": "Live web app",
       "publicRepo": false,
-      "demoUrl": null,
+      "demoUrl": "https://tn-citizen-hub.vercel.app/",
       "caseStudy": [
         {
-          "title": "A closer look, coming soon",
-          "text": "This project has a reserved place in my portfolio. More details will be added here."
+          "title": "Explore the guide",
+          "text": "Discover popular government services, schemes, and benefits through the live TN Citizen Hub app."
         }
       ],
       "repoUrl": null

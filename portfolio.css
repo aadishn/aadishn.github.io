@@ -19,3 +19,6 @@ dialog{background:var(--paper);color:var(--ink);border:1px solid var(--line);bor
 @media(max-width:600px){.landscape-card figcaption{bottom:78px}.art-note{display:none}}
 @media(max-width:600px){.hero h1{font-size:clamp(3.4rem,21.2vw,5.3rem);white-space:nowrap}}
 @media(min-width:601px) and (max-width:1100px){.landscape-card figcaption{bottom:80px}}
+
+.pending-actions{display:flex;align-items:center;gap:16px;margin-left:auto}.pending-project .pending-actions .text-link{margin-left:0;white-space:nowrap}
+@media(max-width:600px){.pending-project .pending-actions{margin-left:43px;flex-wrap:wrap}}
