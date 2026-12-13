@@ -99,7 +99,7 @@
       ],
       "status": "Simulation prototype",
       "publicRepo": false,
-      "demoUrl": null,
+      "demoUrl": "https://draftfc-gamma.vercel.app/",
       "caseStudy": [
         {
           "title": "The problem",

@@ -22,3 +22,5 @@ dialog{background:var(--paper);color:var(--ink);border:1px solid var(--line);bor
 
 .pending-actions{display:flex;align-items:center;gap:16px;margin-left:auto}.pending-project .pending-actions .text-link{margin-left:0;white-space:nowrap}
 @media(max-width:600px){.pending-project .pending-actions{margin-left:43px;flex-wrap:wrap}}
+
+.project-card{display:flex;flex-direction:column}.project-info{display:flex;flex:1;flex-direction:column}.project-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 18px;margin-top:auto;padding-top:16px}.project-info .project-actions .text-link{margin-top:0}
