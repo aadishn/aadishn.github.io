@@ -11,7 +11,7 @@ const sections=sectionLinks.map(a=>document.querySelector(a.getAttribute('href')
 let scrollPending=false;
 function updateCurrentSection(){scrollPending=false;let active=sections[0];for(const section of sections){if(section.getBoundingClientRect().top<=150)active=section;}if(innerHeight+scrollY>=document.documentElement.scrollHeight-10)active=sections.at(-1);for(const link of sectionLinks){if(link.getAttribute('href')===`#${active.id}`)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');}}
 addEventListener('scroll',()=>{if(!scrollPending){scrollPending=true;requestAnimationFrame(updateCurrentSection);}}, {passive:true});addEventListener('resize',updateCurrentSection);addEventListener('load',updateCurrentSection);updateCurrentSection();
-const contentPromise=fetch(new URL('./portfolio-content.json?v=44dee03b7d9c', import.meta.url)).then(response=>{if(!response.ok)throw new Error('Content unavailable');return response.json();});
+const contentPromise=fetch(new URL('./portfolio-content.json?v=bcfee2368afa', import.meta.url)).then(response=>{if(!response.ok)throw new Error('Content unavailable');return response.json();});
 const projectDialog=document.querySelector('#project-dialog');
 const certificateDialog=document.querySelector('#certificate-dialog');
 let dialogTrigger;
